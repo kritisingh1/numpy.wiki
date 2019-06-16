@@ -14,4 +14,23 @@ You should know your strengths multi folds than your weaknesses, especially if y
 Now comes the fun part, results announced finally! AANNDD, I was NOT selected. Things happen, life goes on :)
 
 ## rm -rf Negativity/
-Not overreacting, I was devastated, it took a toll on my end terms as well. Not blaming anyone, but this is what happened. I told a couple of times in this blog post as well that I was not a very super confident person, always doubting my abilities, questioning myself on whether I did deserve it or not, etc etc etc. However, all things aside, 
+Not overreacting, I was devastated, it took a toll on my end terms as well. Not blaming anyone, but this is what happened. I told a couple of times in this blog post as well that I was not a very super confident person, always doubting my abilities, questioning myself on whether I did deserve it or not, etc etc etc. The best thing about time is that it passes, whether good or bad. I got over this earlier than expected.
+
+## git status
+To divert myself, I also did competitive for some time, participated in hackathons, won a few of them, went around in developer workshops and conferences, continued making contributions in a few communities. Failures have always hit me hard, but I make sure they regret.
+After a few months, the program was announced again. And I had made a point to keep away all the red flags I faced earlier. Yeah, I know it may sound very different from all the other blogs you might have read for the same. But thats how it is.
+
+## git diff
+What was different from the last time? Well since I took a cursory glance on the past events previously, I will be describing the general DO's and DONT's of being an open source collaborator, which also applies to Outreachy aspirants:-
+
+### DO's
+
+* No matter how well versed you are in some skill, if you are new to a community, always begin with the issues labelled as easy, good-first-issue, beginner or similar tags. This is necessary as every community has some specific protocols regarding the conduct they expect from a new contributor. So if the issue is basic, you can focus more on the guidelines initially, and also get a beginner level understanding about what is the best way to move forward.
+* After you have scouted out what you're going to solve, ASK if you can work on the same, so that you don't duplicate efforts with some other contributor and avoid subsequent clashes. You can also ask clarification if you're not sure if you understand it correctly. The more upfront you are, the easier things will be for you.
+* Join the community's chat, mailing list, IRC or any other means of communication where you can ping relevant people for help if you get stuck. Trust me, no one is going to judge you even if you ask something 'silly', which you will eventually find out was not so silly.
+* Respond and be active about the issues or pull requests you are involved in. Everyone is busy and no one is particularly fond of delays, especially when it is caused by a volunteer.
+* Choose ONE project and give your everything to it. I learnt this very hard way. I know what constraints you face, the biggest one of which is always the fact that you are not so sure about yourself, whether you are the best among the applicants for that project and whether you have the qualities that people will prefer you above others. Trust me, you have. Just believe and never look back.
+* Gently advance to bigger contributions, which involves working on major issues in the project. Research about the bug, related bugs, what all components are involved, what all components are affected, everything. Ask when you have tried enough and the solution is "not available on the internet"! (Highly unlikely in case you are facing some issue which is not repository specific).
+
+### DONT's
+
