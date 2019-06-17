@@ -31,6 +31,15 @@ What was different from the last time? Well since I took a cursory glance on the
 * Respond and be active about the issues or pull requests you are involved in. Everyone is busy and no one is particularly fond of delays, especially when it is caused by a volunteer.
 * Choose ONE project and give your everything to it. I learnt this very hard way. I know what constraints you face, the biggest one of which is always the fact that you are not so sure about yourself, whether you are the best among the applicants for that project and whether you have the qualities that people will prefer you above others. Trust me, you have. Just believe and never look back.
 * Gently advance to bigger contributions, which involves working on major issues in the project. Research about the bug, related bugs, what all components are involved, what all components are affected, everything. Ask when you have tried enough and the solution is "not available on the internet"! (Highly unlikely in case you are facing some issue which is not repository specific).
+* Open source tends to promote the spirit of collaboration. Try to work as a team, help others when they are stuck.
+Knowledge increases on sharing. 
 
 ### DONT's
+* Do not try to skip the code of conduct regarding contributions. Its highly likely you'll make unexpected mistakes that way and which shows your lack of sincerity.
+* Do not start working on issues claimed by other contributors. You can always find one or the other issue unclaimed and perfect to work on. No need to start clashing so early, this thing turns very ugly very soon.
+* Do not ask questions which you can find solutions to easily on googling. It will save time of yours and others.
+* Do not work on multiple projects -- read this two times. Efforts are divided and wasted a lot this way.
+
+## git add NumPy
+Ever imagined how it would be to write Python code for training models without NumPy? Yes I was excited because probably this was the one of the very few organizations whose product was a direct part of our routine lives. Being a Computer Science undergraduate, we regularly get mini projects for studying and implementing models for various problem statements in machine learning, and I was very habituated with `import numpy as np` and now I get the opportunity to write guides for people like me, I was so in for it! I contacted the mentors on the beginner issues to solve, submitted a bunch of pull requests which got reviewed so quickly, and my changes were on prod even before realizing! My mentors, Matti Picus and Sebastian Berg were very responsive and helpful throughout. The results were declared and I was selected to work on the project -- Improve C API documentation for NumPy -- fun begins!!
 
