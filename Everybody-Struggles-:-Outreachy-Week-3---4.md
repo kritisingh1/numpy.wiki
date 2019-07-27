@@ -14,7 +14,7 @@ Getting stuck and struggling is an integral part of learning. Zero challenges, z
 If you're stuck -
 * Google, Google some more, and more. Its such a high chance that you're not the first to face the particular problem unless its too specific to your project and you don't have documentation for reference. Most of the problems encountered while initial setup are system issues and can be easily solved by looking around and tweaking with the system itself, don't mistakenly purge your Python2.7 though if you don't want your Ubuntu desktop to disappear (yeah, I did that once!)
 * If the above doesn't work after 2-3 tries, ask on IRC or public chat of the community, you will get an answer very soon unless its a public holiday.
-* If nothing works (which is very very unlikely), contact your mentor.
+* If nothing works (which is very very unlikely), contact your mentor. Ask the right question to the right people, tell them what were you trying to get at, how did you approach the problem, what all did you try to solve and finally ask how to solve it; often helps in narrowing down a lot of things, plus point being now you know what all doesn't work in addition to knowing what does work!
 * Don't get stuck for indefinite time, in the ego of solving on your own at any cost. Putting 3-4 hours is good, but anything more 6 hours is sheer waste of time. Just ASK! no matter how silly your doubt seem to you.
 
 Rest in the next edition!
