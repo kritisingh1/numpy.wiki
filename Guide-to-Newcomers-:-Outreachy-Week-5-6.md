@@ -27,4 +27,6 @@ But what if it's C?
 * Append the test to an existing suite, or create a new file to keep all clean, and `python3 runtests.py`
 And, finally if everything goes well, (means if you don't get any pointer errors, since almost everything in C API is made up of pointers), you're good to go.
 
+Documentation in NumPy follows a standard procedure outlined [here](https://numpy.org/devdocs/docs/howto_document.html) and don't worry if you didn't go through the link before making the pull request, it won't be in until it adheres to the standards :P 
+
 During these two weeks, I worked on the following things:-
